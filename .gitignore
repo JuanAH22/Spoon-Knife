@@ -1,0 +1,6 @@
+*.log
+*.tmp
+Thumbs.db
+node_modules/
+.vscode/
+secreto.txt
